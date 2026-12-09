@@ -1,6 +1,12 @@
 
 # Pixel Art Generator
 
+## Öğrenci Bilgileri
+
+- Ad: Yiğit Alp
+- Soyad: Öztürk
+- Öğrenci Numarası: 26360859046
+
 # Proje Hakkında
 
 Bu proje, Python programlama dili kullanılarak geliştirilmiş bir Pixel Art Generator uygulamasıdır. Program, kullanıcıdan aldığı RGB renk değerleri ve görsel boyutlarıyla PPM formatında dijital görüntüler oluşturur.
