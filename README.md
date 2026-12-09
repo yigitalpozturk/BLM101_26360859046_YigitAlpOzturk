@@ -35,6 +35,10 @@ RGB renk modeli
 
 PPM (P3) görüntü formatı
 
+## Programın Genel Yapısı
+
+Program, kullanıcıdan alınan bilgiler doğrultusunda seçilen desene uygun bir PPM görüntüsü oluşturacak şekilde düzenlenmiştir. İlk olarak kullanıcıdan desen seçimi alınır. Ardından seçilen desene göre gerekli renk ve görsel boyutları belirlenir. İlgili algoritma kullanılarak piksellerin RGB değerleri hesaplanır ve iç içe döngüler yardımıyla PPM dosyasına yazılır. Programda renk ve boyut girişlerini kontrol etmek amacıyla ayrı fonksiyonlar kullanılmıştır. Böylece kodun daha düzenli, okunabilir ve yönetilebilir olması sağlanmıştır.
+
 ## Kullanılan Fonksiyonlar
 
 renk_al(): Kullanıcıdan 0–255 aralığında RGB renk değerleri alır. Geçersiz girişlerde yeniden değer istenmesini sağlar.
