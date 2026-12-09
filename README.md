@@ -37,7 +37,7 @@ boyut_al(): Görüntünün genişlik ve yükseklik değerlerini alır. Boyutlar�
 
 Proje dosyasının bulunduğu klasörde terminal açılarak aşağıdaki komut çalıştırılır:
 
-python proje.py
+python src/proje.py
 
 Program açıldığında kullanıcıdan oluşturmak istediği desen seçilir. Ardından gerekli RGB renk değerleri ve görsel boyutları girilir.
 
