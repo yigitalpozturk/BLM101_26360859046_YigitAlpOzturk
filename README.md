@@ -67,7 +67,9 @@ Oluşturulan görüntüler PPM P3 formatında kaydedilir. Dosyada sırasıyla fo
 
 ## Proje Dosyaları
 
-proje.py: Ana Python programı.
+src/proje.py: Ana Python programı.
+
+proje.py: Ana Python programı.(yedek olarak duruyor)
 
 sunum.pdf: Projenin teorik ve uygulamalı anlatımını içeren sunum.
 
