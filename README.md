@@ -7,6 +7,10 @@
 - Soyad: Öztürk
 - Öğrenci Numarası: 26360859046
 
+## Proje Konusu
+
+Görsel Veri Temsili ve Piksel Sanatı (RGB & Bitmap)
+
 # Proje Hakkında
 
 Bu proje, Python programlama dili kullanılarak geliştirilmiş bir Pixel Art Generator uygulamasıdır. Program, kullanıcıdan aldığı RGB renk değerleri ve görsel boyutlarıyla PPM formatında dijital görüntüler oluşturur.
